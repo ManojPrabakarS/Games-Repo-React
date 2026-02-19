@@ -263,6 +263,8 @@ function TicTacToe({ onBack }) {
                       key={index}
                       onClick={() => handleClick(index)}
                       style={{
+                        width: '100%',
+                        height: '100%',
                         fontSize: '3rem',
                         fontWeight: 'bold',
                         border: '2px solid #dee2e6',
@@ -270,7 +272,10 @@ function TicTacToe({ onBack }) {
                         backgroundColor: isWinningCell ? '#d4edda' : 'white',
                         cursor: cell || winner ? 'not-allowed' : 'pointer',
                         transition: 'all 0.2s',
-                        color: cell === 'X' ? '#0d6efd' : '#dc3545'
+                        color: cell === 'X' ? '#0d6efd' : '#dc3545',
+                        display: 'flex',
+                        alignItems: 'center',
+                        justifyContent: 'center'
                       }}
                       onMouseEnter={(e) => {
                         if (!cell && !winner) {

@@ -287,17 +287,17 @@ function BlockGame({ onBack }) {
                 </div>
 
                 {isPlaying && (
-                  <div className="mt-3 d-flex gap-4 p-2 d-lg-none">
-                    <Button variant="secondary" onClick={() => moveHorizontal(-1)}>
+                  <div className="mt-3 d-flex gap-4  d-lg-none">
+                    <Button variant="secondary" className='p-3' onClick={() => moveHorizontal(-1)}>
                       ←
                     </Button>
-                    <Button variant="secondary" onClick={rotate}>
+                    <Button variant="secondary" className='p-3' onClick={rotate}>
                       ↺
                     </Button>
-                    <Button variant="secondary" onClick={moveDown}>
+                    <Button variant="secondary" className='p-3' onClick={moveDown}>
                       ↓
                     </Button>
-                    <Button variant="secondary" onClick={() => moveHorizontal(1)}>
+                    <Button variant="secondary" className='p-3' onClick={() => moveHorizontal(1)}>
                       →
                     </Button>
                   </div>
